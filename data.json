@@ -1,5 +1,6 @@
 {
   "heatmap": {
+    "2026-12-22": 385.8,
     "2026-12-21": 279.1,
     "2026-12-20": 392.5,
     "2026-12-19": 362.5,
@@ -337,8 +338,8 @@
   },
   "stats": {
     "Віджимання": {
-      "total": 541,
-      "current_streak": 0,
+      "total": 542,
+      "current_streak": 1,
       "best_streak": 291,
       "win_rate": 98.7,
       "vector": "Тіло",
@@ -346,7 +347,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 315,
+      "total_age_days": 316,
       "history": [
         "2026-02-11",
         "2026-02-12",
@@ -658,12 +659,13 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ]
     },
     "Читання книжки": {
-      "total": 341,
-      "current_streak": 0,
+      "total": 342,
+      "current_streak": 1,
       "best_streak": 274,
       "win_rate": 99.0,
       "vector": "Розум",
@@ -671,7 +673,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 308,
+      "total_age_days": 309,
       "history": [
         "2026-02-18",
         "2026-02-19",
@@ -977,20 +979,21 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ]
     },
     "Прибирання": {
-      "total": 295,
-      "current_streak": 288,
-      "best_streak": 288,
+      "total": 296,
+      "current_streak": 289,
+      "best_streak": 289,
       "win_rate": 99.3,
       "vector": "Соціалізація",
       "architecture": "Звичка",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 296,
+      "total_age_days": 297,
       "history": [
         "2026-03-02",
         "2026-03-03",
@@ -1285,20 +1288,21 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Вивчення та запис тем": {
-      "total": 286,
-      "current_streak": 281,
-      "best_streak": 281,
+      "total": 287,
+      "current_streak": 282,
+      "best_streak": 282,
       "win_rate": 99.6,
       "vector": "Розум",
       "architecture": "Звичка",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 282,
+      "total_age_days": 283,
       "history": [
         "2026-03-16",
         "2026-03-17",
@@ -1580,20 +1584,21 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Виконання завдань": {
-      "total": 292,
-      "current_streak": 278,
-      "best_streak": 278,
+      "total": 293,
+      "current_streak": 279,
+      "best_streak": 279,
       "win_rate": 99.6,
       "vector": "Розум",
       "architecture": "Навчання",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 279,
+      "total_age_days": 280,
       "history": [
         "2026-03-19",
         "2026-03-20",
@@ -1872,20 +1877,21 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Дії в денний час": {
-      "total": 364,
-      "current_streak": 181,
-      "best_streak": 181,
+      "total": 365,
+      "current_streak": 182,
+      "best_streak": 182,
       "win_rate": 95.7,
       "vector": "Філософія",
       "architecture": "Поведінка",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 279,
+      "total_age_days": 280,
       "history": [
         "2026-03-19",
         "2026-03-20",
@@ -2153,20 +2159,21 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Холодний душ": {
-      "total": 265,
-      "current_streak": 263,
-      "best_streak": 263,
+      "total": 266,
+      "current_streak": 264,
+      "best_streak": 264,
       "win_rate": 99.6,
       "vector": "Тіло",
       "architecture": "Звичка",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 264,
+      "total_age_days": 265,
       "history": [
         "2026-04-03",
         "2026-04-04",
@@ -2430,20 +2437,21 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Вмитися зранку": {
-      "total": 330,
-      "current_streak": 315,
-      "best_streak": 315,
+      "total": 331,
+      "current_streak": 316,
+      "best_streak": 316,
       "win_rate": 98.5,
       "vector": "Тіло",
       "architecture": "Звичка",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 335,
+      "total_age_days": 336,
       "history": [
         "2026-01-22",
         "2026-01-23",
@@ -2774,12 +2782,13 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Запис та повторення англійських слів": {
-      "total": 476,
-      "current_streak": 16,
+      "total": 477,
+      "current_streak": 17,
       "best_streak": 182,
       "win_rate": 98.1,
       "vector": "Розум",
@@ -2787,7 +2796,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 257,
+      "total_age_days": 258,
       "history": [
         "2026-04-10",
         "2026-04-11",
@@ -3040,7 +3049,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Сон до 11:00": {
@@ -3053,7 +3063,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 232,
+      "total_age_days": 233,
       "history": [
         "2026-05-05",
         "2026-05-06",
@@ -3138,8 +3148,8 @@
       ]
     },
     "Запис в щоденик": {
-      "total": 209,
-      "current_streak": 0,
+      "total": 210,
+      "current_streak": 1,
       "best_streak": 65,
       "win_rate": 95.0,
       "vector": "Філософія",
@@ -3147,7 +3157,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 218,
+      "total_age_days": 219,
       "history": [
         "2026-05-19",
         "2026-05-20",
@@ -3355,12 +3365,13 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ]
     },
     "Пробіжка": {
-      "total": 84.626611,
-      "current_streak": 0,
+      "total": 84.626621,
+      "current_streak": 1,
       "best_streak": 170,
       "win_rate": 98.8,
       "vector": "Тіло",
@@ -3368,7 +3379,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 172,
+      "total_age_days": 173,
       "history": [
         "2026-07-04",
         "2026-07-05",
@@ -3539,12 +3550,13 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ]
     },
     "Комплекс вправ для ніг": {
-      "total": 161,
-      "current_streak": 0,
+      "total": 162,
+      "current_streak": 1,
       "best_streak": 141,
       "win_rate": 97.6,
       "vector": "Тіло",
@@ -3552,7 +3564,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": "1 виконання комплексу це: \n20 присідань\n10 випадів на кожну ногу\n20 підйомів на носки\n30–60 секунд стояти на одній нозі (на кожній)\n30 секунд розтягнути литки",
-      "total_age_days": 165,
+      "total_age_days": 166,
       "history": [
         "2026-07-11",
         "2026-07-12",
@@ -3714,20 +3726,21 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ]
     },
     "Шаблон дій": {
       "total": 38,
       "current_streak": 0,
       "best_streak": 11,
-      "win_rate": 27.0,
+      "win_rate": 26.8,
       "vector": "Філософія",
       "architecture": "Шаблон",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": "1 виконання це 60 хв дії",
-      "total_age_days": 141,
+      "total_age_days": 142,
       "history": [
         "2026-08-11",
         "2026-08-12",
@@ -3770,16 +3783,16 @@
       ]
     },
     "Чистка зубів зранку та перед сном": {
-      "total": 142,
-      "current_streak": 0,
+      "total": 143,
+      "current_streak": 1,
       "best_streak": 38,
-      "win_rate": 87.7,
+      "win_rate": 87.8,
       "vector": "Тіло",
       "architecture": "Звичка",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": "1 виконання це чистка зубів ввечері чи зранку",
-      "total_age_days": 130,
+      "total_age_days": 131,
       "history": [
         "2026-08-15",
         "2026-08-17",
@@ -3894,20 +3907,21 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ]
     },
     "Вправи зі Штангою": {
-      "total": 82,
-      "current_streak": 0,
+      "total": 83,
+      "current_streak": 1,
       "best_streak": 53,
-      "win_rate": 96.0,
+      "win_rate": 96.1,
       "vector": "Тіло",
       "architecture": "Звичка",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 75,
+      "total_age_days": 76,
       "history": [
         "2026-10-09",
         "2026-10-10",
@@ -3980,20 +3994,21 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ]
     },
     "0ef8e9af25a39c0f58fb136208773773": {
-      "total": 56,
-      "current_streak": 56,
-      "best_streak": 56,
+      "total": 57,
+      "current_streak": 57,
+      "best_streak": 57,
       "win_rate": 96.6,
       "vector": "Тіло",
       "architecture": "Принцип",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 58,
+      "total_age_days": 59,
       "history": [
         "2026-10-27",
         "2026-10-28",
@@ -4050,20 +4065,21 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Чаю більше за каву": {
       "total": 19,
       "current_streak": 0,
       "best_streak": 5,
-      "win_rate": 32.8,
+      "win_rate": 32.2,
       "vector": "Тіло",
       "architecture": "Принцип",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 58,
+      "total_age_days": 59,
       "history": [
         "2026-10-27",
         "2026-10-28",
@@ -4087,16 +4103,16 @@
       ]
     },
     "Навички Вербаліки та Невербаліки": {
-      "total": 13,
-      "current_streak": 1,
+      "total": 14,
+      "current_streak": 2,
       "best_streak": 7,
-      "win_rate": 46.4,
+      "win_rate": 48.3,
       "vector": "Соціалізація",
       "architecture": "Поведінка",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 28,
+      "total_age_days": 29,
       "history": [
         "2026-11-25",
         "2026-11-26",
@@ -4110,20 +4126,21 @@
         "2026-12-11",
         "2026-12-12",
         "2026-12-14",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Зміна слово творення (Сила слів)": {
-      "total": 22,
-      "current_streak": 2,
+      "total": 23,
+      "current_streak": 3,
       "best_streak": 9,
-      "win_rate": 78.6,
+      "win_rate": 79.3,
       "vector": "Соціалізація",
       "architecture": "Поведінка",
       "days_to_peak": null,
       "parent_nodes": "Запис в щоденик",
       "metrics": null,
-      "total_age_days": 28,
+      "total_age_days": 29,
       "history": [
         "2026-11-25",
         "2026-11-26",
@@ -4146,20 +4163,21 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Сила дій (з’вязка принципів з Філософією)": {
-      "total": 26,
-      "current_streak": 19,
-      "best_streak": 19,
-      "win_rate": 92.9,
+      "total": 27,
+      "current_streak": 20,
+      "best_streak": 20,
+      "win_rate": 93.1,
       "vector": "Соціалізація",
       "architecture": "Поведінка",
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 28,
+      "total_age_days": 29,
       "history": [
         "2026-11-25",
         "2026-11-26",
@@ -4186,7 +4204,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "Вартовий ТІЛА": {
@@ -4199,7 +4218,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 221,
+      "total_age_days": 222,
       "history": [
         "2026-05-22",
         "2026-05-29",
@@ -4319,7 +4338,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 220,
+      "total_age_days": 221,
       "history": [
         "2026-05-29",
         "2026-05-30",
@@ -4455,7 +4474,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 220,
+      "total_age_days": 221,
       "history": [
         "2026-05-21",
         "2026-05-29",
@@ -4594,7 +4613,7 @@
       "days_to_peak": null,
       "parent_nodes": null,
       "metrics": null,
-      "total_age_days": 219,
+      "total_age_days": 220,
       "history": [
         "2026-05-29",
         "2026-05-30",
